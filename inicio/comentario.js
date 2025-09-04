@@ -9,3 +9,5 @@ console.log('Passo #03')
     de múltiplas
     linhas!
  */
+
+console.log('Passo #02');
